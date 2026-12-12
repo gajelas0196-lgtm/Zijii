@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Selamat Datang di Z'LIGHT",
+    "date": "2026-12-12",
+    "author": "Admin",
+    "category": "umum",
+    "summary": "Aplikasi resmi Z'LIGHT telah rilis untuk publik.",
+    "content": "Kami dengan bangga memperkenalkan Z'LIGHT — aplikasi serba bisa untuk kebutuhan digital Anda. Silakan login untuk memulai. Jika ada kendala, hubungi admin di Telegram.",
+    "pinned": true
+  },
+  {
+    "id": 2,
+    "title": "Pemeliharaan Server Terjadwal",
+    "date": "2026-12-15",
+    "author": "Admin",
+    "category": "maintenance",
+    "summary": "Akan ada pemeliharaan pada 15 Desember 2026 pukul 00:00-02:00 WIB.",
+    "content": "Dalam rangka peningkatan kualitas layanan, server akan dimatikan sementara pada tanggal 15 Desember 2026 pukul 00:00 WIB sampai 02:00 WIB. Selama periode ini, aplikasi mungkin tidak dapat diakses.",
+    "pinned": false
+  },
+  {
+    "id": 3,
+    "title": "Fitur Baru: Seller Panel",
+    "date": "2026-12-20",
+    "author": "Admin",
+    "category": "update",
+    "summary": "Sekarang Anda bisa mengelola produk langsung dari aplikasi.",
+    "content": "Fitur Seller Panel telah hadir. Fitur ini memungkinkan Anda mengelola produk, melihat riwayat penjualan, dan berkomunikasi dengan pembeli langsung dari aplikasi.",
+    "pinned": false
+  }
+]
