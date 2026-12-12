@@ -1,0 +1,20 @@
+{
+  "app_name": "Z'LIGHT",
+  "version": "1.0.0",
+  "maintenance_mode": false,
+  "force_update": false,
+  "min_version": "1.0.0",
+  "features": {
+    "chat_enabled": true,
+    "seller_enabled": true,
+    "admin_enabled": true
+  },
+  "contact": {
+    "telegram": "https://t.me/By_Zii16",
+    "email": "admin@alya-digital-id.smasnug.web.id"
+  },
+  "message": {
+    "maintenance_text": "Server sedang dalam pemeliharaan. Silakan coba lagi nanti.",
+    "update_text": "Versi baru tersedia. Silakan update aplikasi."
+  }
+}
