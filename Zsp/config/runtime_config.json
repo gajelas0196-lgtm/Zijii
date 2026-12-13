@@ -1,5 +1,5 @@
 {
-  "baseUrl": "http://alya-digital-id.smasnug.web.id:3400",
-  "publicChatWsUrl": "ws://alya-digital-id.smasnug.web.id:3400",
+  "baseUrl": "http://ptero.zhaher.my.id:29017",
+  "publicChatWsUrl": "ws://ptero.zhaher.my.id:29017",
   "notes": "Ubah nilai di atas untuk ganti domain tanpa build ulang. Commit → restart app → otomatis pakai domain baru."
 }
