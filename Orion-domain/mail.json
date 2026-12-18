@@ -1,0 +1,16 @@
+[
+  {
+    "title": "UPDATE v2.0.0 TERSEDIA",
+    "body": "Perbaikan bug login, performa lebih cepat, dan tampilan baru.\n\nSilakan download APK terbaru lewat tombol di bawah.",
+    "date": "2026-12-18",
+    "is_update": true,
+    "apk_url": "https://www.mediafire.com/file/xxxxxxxxxxxx/app-release.apk/file"
+  },
+  {
+    "title": "SELAMAT DATANG",
+    "body": "Terima kasih sudah menggunakan aplikasi kami. Semua informasi update akan muncul di halaman ini.",
+    "date": "2026-12-01",
+    "is_update": false,
+    "apk_url": null
+  }
+]
